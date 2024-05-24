@@ -17,31 +17,37 @@ This repository contains a [turbo repo](https://turbo.build/repo) with the follo
 
 ### Setup
 
-1. Copy the `.env.example` file to `.env.dev` and change the default credentials
+1. Clone the repository
+
+    - ```bash
+      git@github.com:borisnliscool/yar.git
+      ```
+
+2. Copy the `.env.example` file to `.env.dev` and change the default credentials
 
     - ```bash
       cp .env.example .env.dev
       ```
 
-2. Start the development database
+3. Start the development database
 
     - ```bash
       docker compose -f dev-docker-compose.yml up -d
       ```
 
-3. Install dependencies
+4. Install dependencies
 
     - ```bash
         pnpm install
       ```
 
-4. Generate and push the database
+5. Generate and push the database
 
     - ```bash
       pnpm db:generate && pnpm db:push
       ```
 
-5. Start the development server
+6. Start the development server
 
     - ```bash
       pnpm dev
