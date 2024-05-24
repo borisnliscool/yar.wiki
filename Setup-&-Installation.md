@@ -8,6 +8,7 @@ Before you begin, ensure you have the following installed on your system:
 - [Docker](https://docker.com)
 - [Docker Compose](https://docs.docker.com/compose/)
 
+<br/>
 
 ### Step 1: Create a new directory
 
@@ -132,6 +133,7 @@ docker-compose up -d
 
 Your YAR application should now be up and running. You can access it via your web browser at `http://localhost:port` (replace `port` with the port number defined in your `.env` file).
 
+<br/>
 
 ### Troubleshooting
 
